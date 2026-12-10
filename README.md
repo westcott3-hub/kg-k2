@@ -1,2 +1,4 @@
 # kg-k2
 KG Lesson Builder: K2 lesson files
+
+Lesson pictures, sound and video for the KG Lesson Builder. The lessons themselves are in kg-teacher-hub.
